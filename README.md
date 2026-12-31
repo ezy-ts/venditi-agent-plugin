@@ -6,7 +6,7 @@ Nine skills and the Venditi connector in one plugin. [Venditi.AI](https://www.ve
 
 ## Install
 
-This is an [Agent Plugins](https://agent-plugins.org) package: `plugin.json`, `mcp.json` and `skills/`. Install it from this repository in an app that supports the format, such as GitHub Copilot or Visual Studio Code. For Claude, use [venditi-claude-plugin](https://github.com/ezy-ts/venditi-claude-plugin).
+This is an [Agent Plugins](https://agent-plugins.org) package: `plugin.json`, `mcp.json` and `skills/`. Install it from this repository in an app that supports the format, such as GitHub Copilot or Visual Studio Code. Cursor and Grok Build read the same package through `.cursor-plugin/`. For Claude, use [venditi-claude-plugin](https://github.com/ezy-ts/venditi-claude-plugin).
 
 Then connect **Venditi** (`https://login.venditi.ai/mcp`): sign in with your Venditi user and choose your company. You need a Venditi.AI workspace.
 

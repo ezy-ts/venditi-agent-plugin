@@ -1,0 +1,33 @@
+{
+  "name": "venditi",
+  "displayName": "Venditi.AI",
+  "version": "1.0.2",
+  "description": "Review, improve and test your Venditi.AI sales agents, follow up with waiting customers, keep business information current, and add Venditi to your website or your own system.",
+  "author": {
+    "name": "EZY Technology Solutions",
+    "email": "support@venditi.ai"
+  },
+  "publisher": "EZY Technology Solutions",
+  "homepage": "https://www.venditi.ai/en/mcp",
+  "repository": "https://github.com/ezy-ts/venditi-agent-plugin",
+  "license": "MIT",
+  "logo": "assets/icon.png",
+  "keywords": [
+    "ai-agents",
+    "customer-conversations",
+    "whatsapp",
+    "handoff",
+    "sales",
+    "knowledge-base",
+    "web-chat"
+  ],
+  "skills": "./skills/",
+  "mcpServers": {
+    "venditi": {
+      "url": "https://login.venditi.ai/mcp",
+      "auth": {
+        "CLIENT_ID": "https://cursor.com/oauth/mcp-client.json"
+      }
+    }
+  }
+}
