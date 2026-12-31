@@ -1,3 +1,5 @@
+![Venditi.AI logo](assets/logo.png)
+
 # Venditi.AI plugin for Copilot and other AI apps
 
 Nine skills and the Venditi connector in one plugin. [Venditi.AI](https://www.venditi.ai/en) runs AI sales and support agents that talk to your customers on WhatsApp, web chat, Messenger and Instagram. With this plugin your assistant helps you see how they are doing and make them better.
